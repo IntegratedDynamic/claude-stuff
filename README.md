@@ -15,6 +15,8 @@ Rule of thumb: a task that needs dialogue with the human → **skill**; a task y
 
 - **`po`** — Product Owner workflow. Turns a request (one-liner → detailed brief) into a self-contained GitHub issue a dev agent can execute. Clarifies interactively, drafts a spec with [OpenSpec](https://github.com/Fission-AI/OpenSpec) (`proposal`/`specs`/`design`/`tasks`) in a local gitignored `openspec/` workspace, then synthesizes that into the issue and routes it to a dev agent via an `agent:<name>` label. The OpenSpec workspace is disposable scratch — the **issue** is the durable artifact.
 
+- **`repo-convergence`** — Takes stock of the `IntegratedDynamic` repos (open issues and PRs) and moves them toward zero items that need work. Triages each item (label `klaude` for code work, comment when it unblocks, report the rest). Never merges, closes or deletes without the user's confirmation; what remains is listed as "waiting on you".
+
 ## Install (one-time, per machine)
 
 Clone this repo and symlink both trees into your user-level Claude config so agents *and* skills load in **every** repo:
